@@ -286,7 +286,7 @@ function schema(html, lang) {
     foundingDate: '2026',
     logo: `${base}/assets/img/escudo-480.webp`,
     image: `${base}/assets/img/og.jpg`,
-    location: { '@type': 'Place', name: 'Orlando, Florida', address: { '@type': 'PostalAddress', addressLocality: 'Orlando', addressRegion: 'FL', addressCountry: 'US' } },
+    location: { '@type': 'Place', name: 'Orlando, Florida', address: { '@type': 'PostalAddress', streetAddress: '7345 W Sand Lake Rd, Ste 210, 6486', postalCode: '32819', addressLocality: 'Orlando', addressRegion: 'FL', addressCountry: 'US' } },
     founder: { '@type': 'Person', name: 'Maicon Vilela', jobTitle: lang === 'en' ? 'President and founder' : 'Presidente e fundador' },
     memberOf: { '@type': 'SportsOrganization', name: 'United Premier Soccer League (UPSL)' },
     telephone: cfg.telefoneLink,

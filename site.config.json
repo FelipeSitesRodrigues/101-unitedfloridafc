@@ -18,7 +18,7 @@
   "pendencias": [
     "indexar false e dominio vazio até publicar",
     "preço de cada produto da loja: hoje a loja não mostra preço e o pedido fecha no WhatsApp",
-    "endereço completo e CNPJ da empresa do Brasil, endereço e registro (EIN) da empresa dos EUA: entram em empresas no site.config.json",
+    "CNPJ da empresa do Brasil e registro (EIN) da empresa dos EUA: entram em empresas no site.config.json (endereços completos recebidos em 2026-12-08)",
     "seletiva: Sub-13 entra? (vídeo fala Sub-13 a Sub-23; o texto dele, Sub-15 a Sub-23, que é o que está no site)",
     "seletiva: link ou chave Pix dos lotes de R$ 97 e R$ 147 (hoje o clube manda pelo WhatsApp depois da inscrição)",
     "boné: o site usa só a foto da frente; a foto de trás tem a Reebok e ele disse que o boné não terá Reebok",
@@ -28,11 +28,11 @@
   ],
   "empresas": {
     "eua": {
-      "endereco": "Orlando, Florida, USA",
+      "endereco": "7345 W Sand Lake Rd, Ste 210, 6486, Orlando, FL 32819, USA",
       "registro": ""
     },
     "brasil": {
-      "endereco": "Rio de Janeiro, RJ, Brasil",
+      "endereco": "Av. das Américas, 4200, Bloco 1, Sala 305, Barra da Tijuca, Rio de Janeiro, RJ, CEP 22640-907, Brasil",
       "registro": ""
     }
   }
