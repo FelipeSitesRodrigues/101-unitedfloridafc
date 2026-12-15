@@ -33,6 +33,10 @@
 .hero__conteudo { display: grid; justify-items: start; }
 .hero__escudo, .hero__escudo img { display: block; width: 128px; height: auto; }
 .hero__escudo { filter: drop-shadow(0 10px 30px rgb(4 12 40 / .5)); }
+/* o escudo entra sem desfoque: blur animado por cima do drop-shadow vira um quadrado borrado
+   no WebKit do iPhone (navegador do Instagram). Só opacidade e deslize; a sombra fica parada. */
+.js .hero__escudo.anim-hero-texto { animation-name: escudo-entra; filter: drop-shadow(0 10px 30px rgb(4 12 40 / .5)); }
+@keyframes escudo-entra { from { opacity: 0; transform: translate3d(0, 14px, 0); } }
 .hero__titulo { max-width: 8em; margin-top: 22px; font-size: 80px; line-height: .98; letter-spacing: -.03em; }
 .hero__titulo em { display: block; letter-spacing: -.035em; }
 .hero__sub { margin-top: 18px; font: 600 26px/1.2 var(--f-rotulo); letter-spacing: -.01em; color: var(--celeste); }
